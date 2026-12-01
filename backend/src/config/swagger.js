@@ -1,0 +1,55 @@
+const swaggerSpec = {
+  openapi: '3.0.3',
+  info: {
+    title: 'triVector Solutions Sales API',
+    version: '1.0.0',
+    description:
+      "API for triVector Solutions' industrial automation sales portal. The supplied PBCFlowpro operational modules are retained for future adaptation.",
+  },
+  servers: [{ url: '/api', description: 'API Base Path' }],
+  components: {
+    securitySchemes: {
+      bearerAuth: {
+        type: 'http',
+        scheme: 'bearer',
+        bearerFormat: 'JWT',
+      },
+    },
+  },
+  security: [{ bearerAuth: [] }],
+  paths: {
+    '/auth/login': { post: { summary: 'Authenticate user and issue JWT tokens', tags: ['Auth'] } },
+    '/auth/refresh': { post: { summary: 'Refresh JWT access token', tags: ['Auth'] } },
+    '/auth/logout': { post: { summary: 'Revoke active refresh session', tags: ['Auth'] } },
+    '/auth/forgot-password': { post: { summary: 'Request password reset token', tags: ['Auth'] } },
+    '/auth/reset-password': { post: { summary: 'Reset password with token', tags: ['Auth'] } },
+    '/users': { get: { summary: 'List users', tags: ['Users'] }, post: { summary: 'Create user', tags: ['Users'] } },
+    '/customers': { get: { summary: 'List customers', tags: ['CRM'] }, post: { summary: 'Register customer', tags: ['CRM'] } },
+    '/sales-leads': { get: { summary: "List industrial automation sales leads in the current user scope", tags: ['Sales'] }, post: { summary: 'Create an industrial automation sales lead', tags: ['Sales'] } },
+    '/sales-leads/summary': { get: { summary: "Get sales pipeline KPIs for the current user scope", tags: ['Sales'] } },
+    '/sales-leads/{id}': { patch: { summary: 'Update a sales lead and pipeline stage', tags: ['Sales'] } },
+    '/enquiries': { get: { summary: 'List enquiries', tags: ['Enquiries'] }, post: { summary: 'Create enquiry', tags: ['Enquiries'] } },
+    '/enquiries/{id}/convert-to-quotation': { post: { summary: 'Convert enquiry to quotation', tags: ['Enquiries'] } },
+    '/quotations': { get: { summary: 'List quotations', tags: ['Quotations'] }, post: { summary: 'Create quotation', tags: ['Quotations'] } },
+    '/quotations/{id}/approve': { post: { summary: 'Approve quotation and auto-create order & production job', tags: ['Quotations'] } },
+    '/quotations/{id}/pdf': { get: { summary: 'Download quotation PDF', tags: ['Quotations'] } },
+    '/orders': { get: { summary: 'List sales orders', tags: ['Orders'] } },
+    '/orders/{id}/revise': { post: { summary: 'Create sales order revision', tags: ['Orders'] } },
+    '/engineering/files': { get: { summary: 'List Gerber/BOM/Drill files', tags: ['Engineering'] }, post: { summary: 'Upload engineering file', tags: ['Engineering'] } },
+    '/production/jobs': { get: { summary: 'List production jobs', tags: ['Production'] }, post: { summary: 'Create production job', tags: ['Production'] } },
+    '/fabrication/stages': { get: { summary: 'List 14-stage fabrication workflow records', tags: ['Fabrication'] } },
+    '/fabrication/stages/{stageId}': { patch: { summary: 'Update fabrication stage status, operator, machine & qty', tags: ['Fabrication'] } },
+    '/assembly/stages': { get: { summary: 'List PCBA SMT/THT assembly stages', tags: ['Assembly'] } },
+    '/inventory/items': { get: { summary: 'List inventory items & stock valuation', tags: ['Inventory'] }, post: { summary: 'Create inventory item', tags: ['Inventory'] } },
+    '/inventory/transactions': { post: { summary: 'Record atomic stock in/out/reserve/wastage transaction', tags: ['Inventory'] } },
+    '/quality/inspections': { get: { summary: 'List IQC/IPQC/FQC/AOI inspections', tags: ['Quality'] }, post: { summary: 'Record QC inspection', tags: ['Quality'] } },
+    '/testing': { get: { summary: 'List E-Test/ICT/FCT results', tags: ['Testing'] }, post: { summary: 'Record test result', tags: ['Testing'] } },
+    '/dispatch': { get: { summary: 'List dispatches', tags: ['Dispatch'] }, post: { summary: 'Create packing & QR/barcode dispatch', tags: ['Dispatch'] } },
+    '/finance/invoices': { get: { summary: 'List GST & Proforma invoices', tags: ['Finance'] }, post: { summary: 'Generate invoice', tags: ['Finance'] } },
+    '/finance/payments': { post: { summary: 'Record customer/vendor payment', tags: ['Finance'] } },
+    '/reports/dashboard': { get: { summary: 'Role-tailored KPI dashboard metrics', tags: ['Reports'] } },
+    '/ai/query': { post: { summary: 'Run OpenAI analysis grounded in PostgreSQL snapshot', tags: ['AI'] } },
+  },
+};
+
+module.exports = swaggerSpec;

@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root {
+  --pcb-navy: #071629;
+  --pcb-navy-elevated: #0b2038;
+  --pcb-teal: #2877ef;
+  --pcb-teal-bright: #36c9e8;
+  --pcb-green: #16b8b0;
+  --pcb-bg: #f3f7fb;
+  --pcb-surface: #ffffff;
+  --pcb-surface-muted: #f7fafd;
+  --pcb-border: #e2eaf1;
+  --pcb-text: #11243a;
+  --pcb-text-muted: #64768a;
+  --tv-blue: #2877ef;
+  --tv-cyan: #36c9e8;
+}
+[data-theme='dark'] {
+  --pcb-bg: #071629;
+  --pcb-surface: #0b2038;
+  --pcb-surface-muted: #102b47;
+  --pcb-border: #21415f;
+  --pcb-text: #edf5fb;
+  --pcb-text-muted: #9ab0c3;
+}
+* { box-sizing: border-box; }
+body { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--pcb-bg); color: var(--pcb-text); margin: 0; }
+h1,h2,h3,h4,h5,h6,.fw-bold { font-family: 'Manrope','DM Sans',sans-serif; }
+.mono { font-family: 'SFMono-Regular',Consolas,monospace; }
+.erp-shell { display:flex; min-height:100vh; background:var(--pcb-bg); }
+.erp-sidebar { width:264px; background:linear-gradient(180deg,#071629 0%,#0b2038 100%); color:#eaf4fb; flex-shrink:0; display:flex; flex-direction:column; border-right:1px solid rgba(54,201,232,.22); }
+.erp-sidebar-brand { padding:1.15rem 1.25rem; border-bottom:1px solid rgba(255,255,255,.08); display:flex; align-items:center; gap:.75rem; }
+.erp-brand-icon { width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#2877ef,#36c9e8);display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 15px #2877ef55; }
+.erp-nav-link { display:flex;align-items:center;gap:.7rem;padding:.65rem 1rem;margin:.15rem .65rem;border-radius:8px;color:#b7c7d7;text-decoration:none;font-size:.875rem;font-weight:600;transition:all .16s ease; }
+.erp-nav-link:hover { background:rgba(54,201,232,.1);color:#fff; }
+.erp-nav-link.active { background:linear-gradient(100deg,#2877ef,#168fbf);color:#fff;font-weight:700;box-shadow:0 5px 16px #2877ef38; }
+.erp-main { flex:1;display:flex;flex-direction:column;min-width:0; }
+.erp-topbar { background:var(--pcb-surface);border-bottom:1px solid var(--pcb-border);padding:.75rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;position:sticky;top:0;z-index:20; }
+.erp-content { padding:1.5rem;flex:1; }
+.erp-card { background:var(--pcb-surface);border:1px solid var(--pcb-border);border-radius:13px;box-shadow:0 8px 24px rgba(7,22,41,.035); }
+.kpi-card { background:var(--pcb-surface);border:1px solid var(--pcb-border);border-radius:13px;padding:1.1rem 1.25rem;border-left:4px solid var(--pcb-teal);transition:transform .15s ease,box-shadow .15s ease; }
+.kpi-card:hover { transform:translateY(-2px);box-shadow:0 12px 26px rgba(7,22,41,.08); }
+.btn-pcb-primary { background:linear-gradient(105deg,#2877ef,#1a9fd0);border:0;color:#fff;font-weight:700;border-radius:7px;box-shadow:0 6px 16px #2877ef24; }
+.btn-pcb-primary:hover,.btn-pcb-primary:focus { background:linear-gradient(105deg,#1d64d1,#168bb9);color:#fff; }
+.btn-pcb-navy { background:#071629;border:1px solid rgba(255,255,255,.15);color:#fff; }
+.stage-pill { border:1px solid var(--pcb-border);border-radius:10px;padding:.75rem;background:var(--pcb-surface-muted); }
+.form-control,.form-select { border-color:#d9e4ed;border-radius:7px;min-height:39px; }
+.form-control:focus,.form-select:focus { border-color:#73b9ed;box-shadow:0 0 0 .2rem rgba(40,119,239,.12); }
+.table { color:var(--pcb-text); }
+.table thead th { color:#6b8094;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-weight:800;border-bottom-color:var(--pcb-border);white-space:nowrap; }
+.table td { border-color:var(--pcb-border);vertical-align:middle; }
+[data-theme='dark'] .table { --bs-table-bg:var(--pcb-surface);--bs-table-color:var(--pcb-text);--bs-table-border-color:var(--pcb-border);--bs-table-striped-bg:var(--pcb-surface-muted);--bs-table-hover-bg:rgba(54,201,232,.08); }
+[data-theme='dark'] .form-control,[data-theme='dark'] .form-select,[data-theme='dark'] .modal-content { background:var(--pcb-surface-muted);color:var(--pcb-text);border-color:var(--pcb-border); }
+[data-theme='dark'] .form-control::placeholder { color:#8aa1b5; }
+.text-muted { color:var(--pcb-text-muted)!important; }
+.sales-eyebrow { color:#2586c5;font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.14em;font-size:.68rem;text-transform:uppercase; }
+.sales-stage-select { min-width:132px;font-size:.78rem;padding:.35rem .5rem; }
+.sales-form-section { border:1px solid var(--pcb-border);border-radius:12px;padding:1rem;background:var(--pcb-surface-muted); }
+.sales-kpi-icon { display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:#eaf6fb;color:#187eb7; }
+[data-theme='dark'] .sales-kpi-icon { background:#143652;color:#70d7eb; }
+@media (max-width:991.98px) { .erp-sidebar { position:fixed;left:-264px;top:0;bottom:0;z-index:1050;transition:left .2s ease; } .erp-sidebar.open { left:0; } .erp-content { padding:1rem; } }

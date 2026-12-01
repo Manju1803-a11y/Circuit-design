@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" fill="none">
+ <defs>
+  <linearGradient id="bg" x1="100" y1="50" x2="800" y2="600"><stop stop-color="#17395e"/><stop offset="1" stop-color="#071629"/></linearGradient>
+  <linearGradient id="arm" x1="450" y1="125" x2="680" y2="540"><stop stop-color="#e9f5ff"/><stop offset=".48" stop-color="#a9c6dc"/><stop offset="1" stop-color="#547895"/></linearGradient>
+  <linearGradient id="blue" x1="400" y1="250" x2="700" y2="550"><stop stop-color="#4ed7f5"/><stop offset="1" stop-color="#1763d5"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef5fa"/><stop offset="1" stop-color="#728ca3"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="15"/></filter>
+ </defs>
+ <rect x="28" y="30" width="844" height="590" rx="32" fill="url(#bg)" stroke="#31516c" stroke-opacity=".65"/>
+ <g opacity=".18" stroke="#6ab8d8"><path d="M55 130h790M55 230h790M55 330h790M55 430h790M55 530h790"/><path d="M150 55v540M300 55v540M450 55v540M600 55v540M750 55v540"/></g>
+ <ellipse cx="505" cy="548" rx="300" ry="32" fill="#020b16" opacity=".7" filter="url(#shadow)"/>
+ <!-- machine base -->
+ <path d="M115 500 500 418l268 65-385 100-268-65Z" fill="#263f56" stroke="#63839b" stroke-width="3"/>
+ <path d="m115 500 268 65v26l-268-65Z" fill="#162d44"/><path d="m383 565 385-82v26l-385 82Z" fill="#10253a"/>
+ <path d="m178 473 312-67 176 43-315 72Z" fill="#49647c" stroke="#829eb2" stroke-width="2"/>
+ <!-- conveyor -->
+ <path d="m116 394 286-62 127 32-287 64Z" fill="#a8bdcb"/><path d="m242 428 287-64v56l-287 63Z" fill="#344f66"/>
+ <g stroke="#8da8bb" stroke-width="5"><path d="m270 421 0 47m42-56v47m42-57v47m42-56v47m42-56v47m42-56v47"/></g>
+ <g fill="#d7e5ec"><rect x="292" y="381" width="44" height="35" rx="4" transform="rotate(-12 292 381)"/><rect x="383" y="361" width="44" height="35" rx="4" transform="rotate(-12 383 361)"/></g>
+ <!-- robot pedestal -->
+ <path d="m540 440 76-17 59 15-78 19Z" fill="#d2e1ea"/><path d="m597 457 78-19v43l-78 19Z" fill="#64839a"/><path d="m540 440 57 17v43l-57-17Z" fill="#91aabe"/>
+ <path d="m577 425 0-54 85-18 0 54-85 18Z" fill="url(#blue)" stroke="#91e8fa" stroke-width="3"/>
+ <!-- lower arm segment -->
+ <path d="m600 384-32-94 40-27 61 88-12 26Z" fill="url(#arm)" stroke="#d8ebf7" stroke-width="4"/>
+ <path d="m568 290 36-20 26 14-38 22Z" fill="#496b88"/><circle cx="584" cy="281" r="30" fill="#dceaf3" stroke="#69869d" stroke-width="7"/><circle cx="584" cy="281" r="12" fill="#1a4770"/>
+ <!-- upper arm -->
+ <path d="m584 255-97-89 19-46 116 67 14 56-29 25Z" fill="url(#arm)" stroke="#d8ebf7" stroke-width="4"/>
+ <path d="m487 166 19-46 33 6 8 27-31 30Z" fill="#55768f"/><circle cx="500" cy="148" r="29" fill="#e3eef5" stroke="#718da2" stroke-width="7"/><circle cx="500" cy="148" r="12" fill="#22527d"/>
+ <!-- wrist & gripper -->
+ <path d="m619 187 44-15 21 31-12 50-43 5-22-30Z" fill="url(#blue)" stroke="#9fefff" stroke-width="3"/><circle cx="650" cy="214" r="15" fill="#123d69" stroke="#93e8fa" stroke-width="4"/>
+ <path d="m664 243 32 20-7 54-20 4-10-44-18 46-20-7 19-65Z" fill="#d8e7f0" stroke="#829db2" stroke-width="4" stroke-linejoin="round"/>
+ <!-- control cabinet -->
+ <path d="m716 226 93-20 0 229-93 21Z" fill="#b7c9d7" stroke="#e9f5fc" stroke-width="4"/><path d="m716 226 93-20v29l-93 20Z" fill="#dce9f0"/><path d="m728 271 69-15v126l-69 15Z" fill="#1a3147"/>
+ <rect x="739" y="280" width="47" height="31" rx="4" fill="#102335" stroke="#4b7b98"/><rect x="745" y="286" width="35" height="19" rx="2" fill="#24b7dd" opacity=".9"/><g fill="#4ee0ba"><circle cx="742" cy="334" r="5"/><circle cx="758" cy="330" r="5"/><circle cx="774" cy="326" r="5"/></g><g stroke="#eaf5fb" stroke-width="3"><path d="m741 353 47-10m-47 23 47-10m-47 23 47-10"/></g>
+ <path d="m735 406 50-11m-50 23 50-11" stroke="#718ba0" stroke-width="4"/>
+ <!-- signal lines -->
+ <path d="M150 160h135v52h68" stroke="#42d4ed" stroke-width="3" stroke-dasharray="8 9" opacity=".8"/><circle cx="353" cy="212" r="6" fill="#42d4ed"/><path d="M725 115h88v55h-45" stroke="#42d4ed" stroke-width="3" stroke-dasharray="8 9" opacity=".8"/><circle cx="768" cy="170" r="6" fill="#42d4ed"/>
+ <g font-family="Arial,sans-serif" fill="#b9d6e8"><text x="92" y="115" font-size="19" font-weight="700" letter-spacing="2">MOTION CONTROL</text><text x="92" y="139" font-size="12" letter-spacing="1">PRECISION • SPEED • RELIABILITY</text><text x="670" y="105" font-size="14" letter-spacing="2">INDUSTRY 4.0</text></g>
+ <g fill="#61d7ee"><circle cx="105" cy="178" r="4"/><circle cx="124" cy="178" r="4"/><circle cx="143" cy="178" r="4"/></g>
+</svg>
