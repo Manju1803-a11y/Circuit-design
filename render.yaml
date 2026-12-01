@@ -8,7 +8,7 @@ services:
   - type: web
     name: trivector-sales-platform
     runtime: node
-    buildCommand: npm --prefix backend install && npm --prefix frontend install && npm --prefix frontend run build
+    buildCommand: npm --prefix backend install --omit=dev && npm --prefix frontend install --include=dev && npm --prefix frontend run build
     startCommand: npm --prefix backend run migrate && npm --prefix backend start
     healthCheckPath: /api/health
     envVars:
